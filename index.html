@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PASTELARIA DUAS IRMÃS — Cardápio</title>
+  <!-- Link externo para CSS (styles.css) -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Ícone/placeholder do site -->
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src = >
+        <h1 class="sr-only">PASTELARIA DUAS IRMÃS</h1>
+      </div>
+
+      <div class="search-wrap">
+        <label for="search" class="sr-only">Buscar no cardápio</label>
+        <input id="search" type="search" placeholder="Buscar por 'carne seca', 'chocolate'..." aria-label="Buscar no cardápio">
+      </div>
+
+      <nav class="filters" aria-label="Filtros do cardápio">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="salgados">Pastéis Salgados</button>
+        <button class="filter-btn" data-filter="doces">Pastéis Doces</button>
+        <button class="filter-btn" data-filter="especiais">Especiais</button>
+        <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+        <button class="filter-btn" data-filter="porcoes">Porções</button>
+      </nav>
+
+      <button id="qr-btn" class="qr-btn" aria-label="Abrir QR Code do cardápio">QR</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="suggestion-banner" aria-live="polite">
+      <!-- Área para sugestões automáticas (ex.: combos) -->
+      <p id="suggestionText" class="suggestion-text" hidden></p>
+    </section>
+
+    <section class="categories" aria-label="Cardápio por categorias">
+      <!-- Cada categoria tem título e grid de produtos -->
+
+      <!-- Produtos (exemplos) -->
+      <div class="category" data-category="salgados">
+        <h2>Pastéis Salgados</h2>
+        <div class="grid products-grid" id="productsGrid">
+
+          <!-- Produto: Pastel de Carne Secas -->
+          <article class="product" data-type="salgado" data-tags="carne seca" data-popular="true">
+            <img src= https://tse4.mm.bing.net/th/id/OIP.-HTQinh2wE5jxR_d9qF9GAHaFF?rs=1&pid=ImgDetMain&o=7&rm=3>
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Carne Seca</h3>
+              <p class="product-desc">Carne seca desfiada, cebola, queijo coalho. 
+                <br>
+                <span class="allergens">Contém glúten, lactose</span></p>
+
+
+              <div class="product-meta">
+                <span class="price">R$ 12,90</span>
+                <div class="qty-wrap">
+                  <label for="qty-1" class="sr-only">Quantidade</label>
+                  <input id="qty-1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="p1">Adicionar</button>
+                <button class="fav-btn" aria-label="Adicionar aos favoritos">❤</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produto: Pastel de Frango -->
+          <article class="product" data-type="salgado" data-tags="frango" data-popular="false">
+            <img src = https://receitason.com/wp-content/uploads/2023/03/pastel-de-frango-com-queijo-e-milho.jpg > 
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Frango com Catupiry</h3>
+              <p class="product-desc">Frango desfiado, Catupiry, ervas. 
+                <br>
+                <span class="allergens">Contém glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 11,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-2" class="sr-only">Quantidade</label>
+                  <input id="qty-2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="p2">Adicionar</button>
+                <button class="fav-btn" aria-label="Adicionar aos favoritos">❤</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produto:  Pastel de Carne moída (exemplo) -->
+          <article class="product" data-type="doce" data-tags="chocolate" data-popular="true">
+            <img src=https://i.ytimg.com/vi/5m1Q2Fe4qxc/maxresdefault.jpg>
+            <div class="product-body">
+              <h3 class="product-name"> Pastel de Carne moída</h3>
+              <p class="product-desc">Carne moída,Queijo Mussarela. 
+                <br>
+                <span class="allergens">Contém glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-3" class="sr-only">Quantidade</label>
+                  <input id="qty-3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="p3">Adicionar</button>
+                <button class="fav-btn" aria-label="Adicionar aos favoritos">❤</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bebida exemplo (Pastel de Presunto e queijo ) -->
+          <article class="product" data-type="bebida" data-tags="caldo de cana" data-popular="true">
+            <img src=https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3>
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Presunto e Queijo</h3>
+              <p class="product-desc">Presunto,Queijo, 
+                <br>
+                <span class="allergens">Contém glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-4" class="sr-only">Quantidade</label>
+                  <input id="qty-4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="p4">Adicionar</button>
+                <button class="fav-btn" aria-label="Adicionar aos favoritos">❤</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Outras categorias: Doces, Especiais, Porções (só título - conteúdo dinamicamente filtrável) -->
+      <div class="category" data-category="doces">
+        <h2>Pastéis Doces</h2>
+        <div class="grid products-grid">
+          
+        </div>
+      </div>
+
+      <div class="category" data-category="especiais" >
+        <h2>Pastéis Especiais</h2>
+        <div class="grid products-grid"></div>
+      </div>
+
+      <div class="category" data-category="porcoes" >
+        <h2>Porções</h2>
+        <div class="grid products-grid"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Carrinho fixo -->
+  <aside id="cart" class="cart" aria-label="Carrinho de compras">
+    <header class="cart-header">
+      <h2>Sacola</h2>
+      <button id="closeCart" aria-label="Fechar sacola">✕</button>
+    </header>
+    <ul id="cartItems" class="cart-items" aria-live="polite"></ul>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cartTotal">R$ 0,00</span></div>
+      <button id="whatsappCheckout" class="btn checkout">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Botão flutuante para abrir carrinho -->
+  <button id="openCartBtn" class="open-cart" aria-label="Abrir sacola">🛍️ <span id="cartCount">0</span></button>
+
+  <!-- Script externo -->
+  <script src="script.js" defer></script>
+</body>
+</html>
